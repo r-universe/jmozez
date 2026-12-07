@@ -11,9 +11,9 @@
 [submodule "tidyepidemio"]
 	path = tidyepidemio
 	url = https://github.com/jmozez/tidyepidemio
-[submodule "tidyinvasion"]
-	path = tidyinvasion
-	url = https://github.com/jmozez/tidyinvasion
+[submodule "tidyinvadr"]
+	path = tidyinvadr
+	url = https://github.com/jmozez/tidyinvadr
 [submodule "tidymapr"]
 	path = tidymapr
 	url = https://github.com/jmozez/tidymapr
