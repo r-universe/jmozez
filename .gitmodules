@@ -20,6 +20,9 @@
 [submodule "tidymetr"]
 	path = tidymetr
 	url = https://github.com/jmozez/tidymetr
+[submodule "tidypopr"]
+	path = tidypopr
+	url = https://github.com/jmozez/tidypopr
 [submodule "tidysoilr"]
 	path = tidysoilr
 	url = https://github.com/jmozez/tidysoilr
